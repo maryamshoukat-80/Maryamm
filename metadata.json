@@ -1,0 +1,6 @@
+{
+  "name": "Python Game Dev Mentor",
+  "description": "An interactive, step-by-step full-stack Python mentor and coding workspace designed to teach programming through game building, complete with live AI code evaluation, a Python expression simulator, and game-building milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
